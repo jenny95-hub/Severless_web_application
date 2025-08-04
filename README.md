@@ -77,6 +77,10 @@ serverless AWS services, including a proper web-based UI and web application fir
    - SQLi & XSS protection
    - Rate limiting (Optional)
 2. Enable **CloudWatch Logs** for Lambda
-3. Monitor blocked & allowed requests in **WAF Dashboard**
 
 ---
+
+#### Implementation guide
+[📘 Download Serverless_web_application.docx](Serverless_web_application.docx)
+
+*Note: This file is large and cannot be previewed on GitHub but can be downloaded by clicking the link.*
